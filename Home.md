@@ -1,4 +1,19 @@
-# quickfix Wiki
+## This is the QuickFIX Wiki
+Most of the Documentation can be found on the *official* QuickFIX website: 
+* http://www.quickfixengine.org
+
+There you will also find link to the FIX Organization and members, such as: 
+* https://www.fixtrading.org/
+* https://github.com/FIXTradingCommunity
+
+And the SF Mailing List:
+* https://sourceforge.net/projects/quickfix/lists/quickfix-developers
+
+And for various languages: 
+* https://github.com/quickfix-j  (Java)
+* http://quickfixn.org/ (.NET)
+* https://github.com/quickfixgo (GO)
+
 
 ## [C++](https://github.com/quickfix/quickfix/wiki/c)
 
